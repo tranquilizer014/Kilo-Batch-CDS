@@ -1,7 +1,7 @@
 {
   "courseName": "Kilo Batch CDS",
   "version": "1.0.0",
-  "lastUpdated": "Nov 2026",
+  "lastUpdated": "Dec 2026",
   "homeUrl": "https://tranquilizer014.github.io/Tranquilizer_work/",
   "coursePdfs": "https://u.pcloud.link/publink/show?code=kZ8SQSJZ6giry6c3cDfaa00RvXRj7jxvMuey",
   "courseTests": null,
@@ -20,15 +20,6 @@
     }
   ],
   "subjects": [
-    {
-      "name": "SSB",
-      "lectures": [
-        {
-          "title": "Right Approach to SSB Interviews",
-          "link": "https://streamtape.com/v/7wMyJlW1ODHAABY/1._Right_Approach_to_SSB_Interviews.mp4"
-        }
-      ]
-    },
     {
       "name": "Biology",
       "lectures": [
